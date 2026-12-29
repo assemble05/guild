@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><radialGradient id="f" cx=".5" cy=".38" r=".75"><stop offset="0" stop-color="#39305A"/><stop offset=".55" stop-color="#191A35"/><stop offset="1" stop-color="#090B16"/></radialGradient>
+<linearGradient id="o" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE9B8"/><stop offset=".5" stop-color="#E3B866"/><stop offset="1" stop-color="#A8742F"/></linearGradient>
+<linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B1D38"/><stop offset="1" stop-color="#0B0C18"/></linearGradient></defs><rect width="512" height="512" rx="112" fill="url(#f)"/><path d="M118 92H394V352L256 452L118 352Z" fill="url(#p)" stroke="url(#o)" stroke-width="18" stroke-linejoin="miter"/>
+<rect x="88" y="70" width="336" height="26" rx="13" fill="url(#o)"/>
+<path d="M154 212L203 254L198 164L256 262L314 164L309 254L358 212L328 320H184Z" fill="url(#o)"/>
+<path d="M256 118L284 262L256 406L228 262Z" fill="url(#o)" stroke="#12132A" stroke-width="10" stroke-linejoin="miter"/>
+<path d="M256 142L256 382L236 262Z" fill="#FFF3D2" opacity=".45"/></svg>

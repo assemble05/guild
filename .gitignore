@@ -1,0 +1,10 @@
+# Criados no uso: chave de acesso, endereco do celular, registros e programas baixados
+chave.txt
+wifi.txt
+*.log
+*.jks
+*.idsig
+node.exe
+platform-tools/
+app/out/
+*.zip
